@@ -1,0 +1,5 @@
+*.xdzb
+*.txt
+*.pdb
+*.exe
+zig/.zig-cache
