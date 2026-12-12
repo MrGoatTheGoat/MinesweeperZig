@@ -1,0 +1,3 @@
+src/main.zig
+../asm/astd.s
+../asm/mchkb.s
