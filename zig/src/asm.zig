@@ -2,6 +2,7 @@ pub extern fn println(s: [*:0]const u8) callconv(.c) void;
 extern fn intToChar(i: u8) callconv(.c) usize;
 extern fn charToInt(i: u8) callconv(.c) usize;
 extern fn upperHexToInt(dc: u16) callconv(.c) usize;
+// those 4 functions are meant for testing, do not use
 extern fn getCellBelow(t: [*] u8, o: usize) callconv(.c) usize;
 extern fn getCellAbove(t: [*] u8, o: usize) callconv(.c) usize;
 extern fn getCellNext(t: [*] u8, o: usize) callconv(.c) usize;

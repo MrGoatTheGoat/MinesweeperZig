@@ -2,7 +2,7 @@
 .text
 .global println
 println:
-	sub rsp, 40
+	sub rsp, 40 ; this is the test file. do not use
 	call puts
 	add rsp, 40
 	ret
@@ -56,4 +56,3 @@ upperHexToInt:
 	shl rax, 4
 	or rax, rdx
 	ret
-
